@@ -1251,15 +1251,15 @@
     }
    ],
    "potd": {
-    "player": "Omarion Hampton",
+    "player": "Baker Mayfield",
     "stat": "Rushing Attempts",
-    "line": "16.5",
+    "line": "3.5",
     "side": "Less",
-    "reason": "Under 16.5 in 4 of last 5, avg 13"
+    "reason": "Under 3.5 in 3 of last 5, avg 2.8"
    },
    "potd_game": {
-    "game": "NE @ LAC",
-    "kickoff": "2026-11-29T15:05:00-06:00"
+    "game": "CAR @ TB",
+    "kickoff": "2026-11-30T19:15:00-06:00"
    },
    "potds": [
     {
@@ -1282,7 +1282,19 @@
      "reason": "Under 16.5 in 4 of last 5, avg 13",
      "game": "NE @ LAC",
      "kickoff": "2026-11-29T15:05:00-06:00",
-     "date": "2026-11-29"
+     "date": "2026-11-29",
+     "result": "MISS",
+     "actual": "22"
+    },
+    {
+     "player": "Baker Mayfield",
+     "stat": "Rushing Attempts",
+     "line": "3.5",
+     "side": "Less",
+     "reason": "Under 3.5 in 3 of last 5, avg 2.8",
+     "game": "CAR @ TB",
+     "kickoff": "2026-11-30T19:15:00-06:00",
+     "date": "2026-11-30"
     }
    ],
    "last_week": {
@@ -1335,13 +1347,13 @@
     "pct": 57.8
    },
    "so_far": {
-    "w": 3,
-    "l": 1
+    "w": 8,
+    "l": 4
    },
-   "writeup": "Week 12 runs Tue Nov 24 to Mon Nov 30 with 16 games (1 on Wednesday, 3 on Thursday, 1 on Friday, 10 on Sunday, 1 on Monday). It opens with GB at LAR on Wednesday at 7:00 PM CT and closes with CAR at TB on Monday night. The free pick for this week is Omarion Hampton under 16.5 rushing attempts in NE @ LAC. The reason in one line: Under 16.5 in 4 of last 5, avg 13. Earlier this week the free pick was Emmett Johnson under 19.5 rushing attempts (hit, finished with 17). So far this week the official picks are 3-1. Last week (Week 11) the official picks went 16-8 (66.7% of legs hit). The free picks went 1-2: Dalton Schultz under 3.5 receptions (hit, finished with 1); Jaydn Ott under 3.5 rushing attempts (missed, finished with 5); Antonio Williams under 3.5 receptions (missed, finished with 9). Other standouts: Joey Slye over 1.5 extra points made (3) and Tyler Warren under 5.5 receptions (1). That puts the season at 167-122 on legs (57.8%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
-   "writeup_words": 202,
-   "updated_at": "2026-11-29T09:06:17-06:00"
+   "writeup": "Week 12 runs Tue Nov 24 to Mon Nov 30 with 16 games (1 on Wednesday, 3 on Thursday, 1 on Friday, 10 on Sunday, 1 on Monday). It opens with GB at LAR on Wednesday at 7:00 PM CT and closes with CAR at TB on Monday night. The free pick for this week is Baker Mayfield under 3.5 rushing attempts in CAR @ TB. The reason in one line: Under 3.5 in 3 of last 5, avg 2.8. Earlier this week the free picks were Emmett Johnson under 19.5 rushing attempts (hit, finished with 17); Omarion Hampton under 16.5 rushing attempts (missed, finished with 22). So far this week the official picks are 8-4. Last week (Week 11) the official picks went 16-8 (66.7% of legs hit). The free picks went 1-2: Dalton Schultz under 3.5 receptions (hit, finished with 1); Jaydn Ott under 3.5 rushing attempts (missed, finished with 5); Antonio Williams under 3.5 receptions (missed, finished with 9). Other standouts: Joey Slye over 1.5 extra points made (3) and Tyler Warren under 5.5 receptions (1). That puts the season at 167-122 on legs (57.8%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
+   "writeup_words": 212,
+   "updated_at": "2026-11-30T08:25:02-06:00"
   }
  },
- "updated_at": "2026-11-29T09:06:17-06:00"
+ "updated_at": "2026-11-30T08:25:02-06:00"
 }
