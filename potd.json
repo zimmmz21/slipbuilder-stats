@@ -1,6 +1,6 @@
 {
  "v": 1,
- "current_week": 12,
+ "current_week": 13,
  "weeks": {
   "5": {
    "week": 5,
@@ -1342,18 +1342,154 @@
     ]
    },
    "season": {
-    "w": 167,
-    "l": 122,
-    "pct": 57.8
+    "w": 175,
+    "l": 126,
+    "pct": 58.1
    },
    "so_far": {
     "w": 8,
     "l": 4
    },
-   "writeup": "Week 12 runs Tue Nov 24 to Mon Nov 30 with 16 games (1 on Wednesday, 3 on Thursday, 1 on Friday, 10 on Sunday, 1 on Monday). It opens with GB at LAR on Wednesday at 7:00 PM CT and closes with CAR at TB on Monday night. The free pick for this week is Baker Mayfield under 3.5 rushing attempts in CAR @ TB. The reason in one line: Under 3.5 in 3 of last 5, avg 2.8. Earlier this week the free picks were Emmett Johnson under 19.5 rushing attempts (hit, finished with 17); Omarion Hampton under 16.5 rushing attempts (missed, finished with 22). So far this week the official picks are 8-4. Last week (Week 11) the official picks went 16-8 (66.7% of legs hit). The free picks went 1-2: Dalton Schultz under 3.5 receptions (hit, finished with 1); Jaydn Ott under 3.5 rushing attempts (missed, finished with 5); Antonio Williams under 3.5 receptions (missed, finished with 9). Other standouts: Joey Slye over 1.5 extra points made (3) and Tyler Warren under 5.5 receptions (1). That puts the season at 167-122 on legs (57.8%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
-   "writeup_words": 212,
-   "updated_at": "2026-11-30T08:25:02-06:00"
+   "writeup": "Week 12 runs Tue Nov 24 to Mon Nov 30 with 16 games (1 on Wednesday, 3 on Thursday, 1 on Friday, 10 on Sunday, 1 on Monday). It opens with GB at LAR on Wednesday at 7:00 PM CT and closes with CAR at TB on Monday night. The free picks were Emmett Johnson under 19.5 rushing attempts (hit, finished with 17); Omarion Hampton under 16.5 rushing attempts (missed, finished with 22); Baker Mayfield under 3.5 rushing attempts. The week's official picks finished 8-4 (66.7% of legs hit). Last week (Week 11) the official picks went 16-8 (66.7% of legs hit). The free picks went 1-2: Dalton Schultz under 3.5 receptions (hit, finished with 1); Jaydn Ott under 3.5 rushing attempts (missed, finished with 5); Antonio Williams under 3.5 receptions (missed, finished with 9). Other standouts: Joey Slye over 1.5 extra points made (3) and Tyler Warren under 5.5 receptions (1). That puts the season at 175-126 on legs (58.1%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
+   "writeup_words": 185,
+   "updated_at": "2026-12-01T09:59:03-06:00"
+  },
+  "13": {
+   "week": 13,
+   "range": {
+    "start": "2026-12-01",
+    "end": "2026-12-07"
+   },
+   "games": [
+    {
+     "away": "KC",
+     "home": "LAR",
+     "kickoff": "2026-12-04T01:15:00Z"
+    },
+    {
+     "away": "CIN",
+     "home": "CLE",
+     "kickoff": "2026-12-06T18:00:00Z"
+    },
+    {
+     "away": "DET",
+     "home": "ATL",
+     "kickoff": "2026-12-06T18:00:00Z"
+    },
+    {
+     "away": "GB",
+     "home": "NO",
+     "kickoff": "2026-12-06T18:00:00Z"
+    },
+    {
+     "away": "JAX",
+     "home": "CHI",
+     "kickoff": "2026-12-06T18:00:00Z"
+    },
+    {
+     "away": "LAC",
+     "home": "TB",
+     "kickoff": "2026-12-06T18:00:00Z"
+    },
+    {
+     "away": "SF",
+     "home": "NYG",
+     "kickoff": "2026-12-06T18:00:00Z"
+    },
+    {
+     "away": "WSH",
+     "home": "TEN",
+     "kickoff": "2026-12-06T18:00:00Z"
+    },
+    {
+     "away": "MIA",
+     "home": "DEN",
+     "kickoff": "2026-12-06T21:05:00Z"
+    },
+    {
+     "away": "PHI",
+     "home": "ARI",
+     "kickoff": "2026-12-06T21:05:00Z"
+    },
+    {
+     "away": "BUF",
+     "home": "NE",
+     "kickoff": "2026-12-06T21:25:00Z"
+    },
+    {
+     "away": "CAR",
+     "home": "MIN",
+     "kickoff": "2026-12-06T21:25:00Z"
+    },
+    {
+     "away": "HOU",
+     "home": "PIT",
+     "kickoff": "2026-12-07T01:20:00Z"
+    },
+    {
+     "away": "DAL",
+     "home": "SEA",
+     "kickoff": "2026-12-08T01:15:00Z"
+    }
+   ],
+   "potd": null,
+   "potd_game": null,
+   "potds": [],
+   "last_week": {
+    "week": 12,
+    "w": 8,
+    "l": 4,
+    "pct": 66.7,
+    "potds": [
+     {
+      "player": "Emmett Johnson",
+      "stat": "Rushing Attempts",
+      "line": "19.5",
+      "side": "Less",
+      "reason": "Under 19.5 in 3 of last 5, avg 10.4; Without VanSumeren: 3.2 carries avg, 8/8 under 19.5; BUF allows the",
+      "game": "KC @ BUF",
+      "kickoff": "2026-11-26T19:20:00-06:00",
+      "date": "2026-11-26",
+      "result": "HIT",
+      "actual": "17"
+     },
+     {
+      "player": "Omarion Hampton",
+      "stat": "Rushing Attempts",
+      "line": "16.5",
+      "side": "Less",
+      "reason": "Under 16.5 in 4 of last 5, avg 13",
+      "game": "NE @ LAC",
+      "kickoff": "2026-11-29T15:05:00-06:00",
+      "date": "2026-11-29",
+      "result": "MISS",
+      "actual": "22"
+     },
+     {
+      "player": "Baker Mayfield",
+      "stat": "Rushing Attempts",
+      "line": "3.5",
+      "side": "Less",
+      "reason": "Under 3.5 in 3 of last 5, avg 2.8",
+      "game": "CAR @ TB",
+      "kickoff": "2026-11-30T19:15:00-06:00",
+      "date": "2026-11-30"
+     }
+    ]
+   },
+   "season": {
+    "w": 175,
+    "l": 126,
+    "pct": 58.1
+   },
+   "so_far": {
+    "w": 0,
+    "l": 0
+   },
+   "writeup": "Week 13 runs Tue Dec 1 to Mon Dec 7 with 14 games (1 on Thursday, 12 on Sunday, 1 on Monday). It opens with KC at LAR on Thursday at 7:15 PM CT and closes with DAL at SEA on Monday night. The free pick posts on game-day mornings once the official cards are out, starting with the first game of the week. Last week (Week 12) the official picks went 8-4 (66.7% of legs hit). The free picks went 1-1: Emmett Johnson under 19.5 rushing attempts (hit, finished with 17); Omarion Hampton under 16.5 rushing attempts (missed, finished with 22); Baker Mayfield under 3.5 rushing attempts. Other standouts: Sam Darnold over 0.5 interceptions thrown (2) and Zay Flowers under 6.5 receptions (5). That puts the season at 175-126 on legs (58.1%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
+   "writeup_words": 157,
+   "updated_at": "2026-12-01T09:59:03-06:00"
   }
  },
- "updated_at": "2026-11-30T08:25:02-06:00"
+ "updated_at": "2026-12-01T09:59:03-06:00"
 }
