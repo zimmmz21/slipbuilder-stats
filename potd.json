@@ -1294,7 +1294,9 @@
      "reason": "Under 3.5 in 3 of last 5, avg 2.8",
      "game": "CAR @ TB",
      "kickoff": "2026-11-30T19:15:00-06:00",
-     "date": "2026-11-30"
+     "date": "2026-11-30",
+     "result": "HIT",
+     "actual": "2"
     }
    ],
    "last_week": {
@@ -1342,17 +1344,17 @@
     ]
    },
    "season": {
-    "w": 175,
-    "l": 126,
-    "pct": 58.1
+    "w": 177,
+    "l": 128,
+    "pct": 58.0
    },
    "so_far": {
-    "w": 8,
-    "l": 4
+    "w": 10,
+    "l": 6
    },
-   "writeup": "Week 12 runs Tue Nov 24 to Mon Nov 30 with 16 games (1 on Wednesday, 3 on Thursday, 1 on Friday, 10 on Sunday, 1 on Monday). It opens with GB at LAR on Wednesday at 7:00 PM CT and closes with CAR at TB on Monday night. The free picks were Emmett Johnson under 19.5 rushing attempts (hit, finished with 17); Omarion Hampton under 16.5 rushing attempts (missed, finished with 22); Baker Mayfield under 3.5 rushing attempts. The week's official picks finished 8-4 (66.7% of legs hit). Last week (Week 11) the official picks went 16-8 (66.7% of legs hit). The free picks went 1-2: Dalton Schultz under 3.5 receptions (hit, finished with 1); Jaydn Ott under 3.5 rushing attempts (missed, finished with 5); Antonio Williams under 3.5 receptions (missed, finished with 9). Other standouts: Joey Slye over 1.5 extra points made (3) and Tyler Warren under 5.5 receptions (1). That puts the season at 175-126 on legs (58.1%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
-   "writeup_words": 185,
-   "updated_at": "2026-12-01T09:59:03-06:00"
+   "writeup": "Week 12 runs Tue Nov 24 to Mon Nov 30 with 16 games (1 on Wednesday, 3 on Thursday, 1 on Friday, 10 on Sunday, 1 on Monday). It opens with GB at LAR on Wednesday at 7:00 PM CT and closes with CAR at TB on Monday night. The free picks were Emmett Johnson under 19.5 rushing attempts (hit, finished with 17); Omarion Hampton under 16.5 rushing attempts (missed, finished with 22); Baker Mayfield under 3.5 rushing attempts (hit, finished with 2). The week's official picks finished 10-6 (62.5% of legs hit). Last week (Week 11) the official picks went 16-8 (66.7% of legs hit). The free picks went 1-2: Dalton Schultz under 3.5 receptions (hit, finished with 1); Jaydn Ott under 3.5 rushing attempts (missed, finished with 5); Antonio Williams under 3.5 receptions (missed, finished with 9). Other standouts: Joey Slye over 1.5 extra points made (3) and Tyler Warren under 5.5 receptions (1). That puts the season at 177-128 on legs (58.0%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
+   "writeup_words": 189,
+   "updated_at": "2026-12-03T09:07:06-06:00"
   },
   "13": {
    "week": 13,
@@ -1432,14 +1434,34 @@
      "kickoff": "2026-12-08T01:15:00Z"
     }
    ],
-   "potd": null,
-   "potd_game": null,
-   "potds": [],
+   "potd": {
+    "player": "Blake Corum",
+    "stat": "Rushing Attempts",
+    "line": "16.5",
+    "side": "Less",
+    "reason": "Snap share 36% last game, 35% last 4"
+   },
+   "potd_game": {
+    "game": "KC @ LAR",
+    "kickoff": "2026-12-03T19:15:00-06:00"
+   },
+   "potds": [
+    {
+     "player": "Blake Corum",
+     "stat": "Rushing Attempts",
+     "line": "16.5",
+     "side": "Less",
+     "reason": "Snap share 36% last game, 35% last 4",
+     "game": "KC @ LAR",
+     "kickoff": "2026-12-03T19:15:00-06:00",
+     "date": "2026-12-03"
+    }
+   ],
    "last_week": {
     "week": 12,
-    "w": 8,
-    "l": 4,
-    "pct": 66.7,
+    "w": 10,
+    "l": 6,
+    "pct": 62.5,
     "potds": [
      {
       "player": "Emmett Johnson",
@@ -1473,23 +1495,25 @@
       "reason": "Under 3.5 in 3 of last 5, avg 2.8",
       "game": "CAR @ TB",
       "kickoff": "2026-11-30T19:15:00-06:00",
-      "date": "2026-11-30"
+      "date": "2026-11-30",
+      "result": "HIT",
+      "actual": "2"
      }
     ]
    },
    "season": {
-    "w": 175,
-    "l": 126,
-    "pct": 58.1
+    "w": 177,
+    "l": 128,
+    "pct": 58.0
    },
    "so_far": {
     "w": 0,
     "l": 0
    },
-   "writeup": "Week 13 runs Tue Dec 1 to Mon Dec 7 with 14 games (1 on Thursday, 12 on Sunday, 1 on Monday). It opens with KC at LAR on Thursday at 7:15 PM CT and closes with DAL at SEA on Monday night. The free pick posts on game-day mornings once the official cards are out, starting with the first game of the week. Last week (Week 12) the official picks went 8-4 (66.7% of legs hit). The free picks went 1-1: Emmett Johnson under 19.5 rushing attempts (hit, finished with 17); Omarion Hampton under 16.5 rushing attempts (missed, finished with 22); Baker Mayfield under 3.5 rushing attempts. Other standouts: Sam Darnold over 0.5 interceptions thrown (2) and Zay Flowers under 6.5 receptions (5). That puts the season at 175-126 on legs (58.1%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
-   "writeup_words": 157,
-   "updated_at": "2026-12-01T09:59:03-06:00"
+   "writeup": "Week 13 runs Tue Dec 1 to Mon Dec 7 with 14 games (1 on Thursday, 12 on Sunday, 1 on Monday). It opens with KC at LAR on Thursday at 7:15 PM CT and closes with DAL at SEA on Monday night. The free pick for this week is Blake Corum under 16.5 rushing attempts in KC @ LAR. The reason in one line: Snap share 36% last game, 35% last 4. Last week (Week 12) the official picks went 10-6 (62.5% of legs hit). The free picks went 2-1: Emmett Johnson under 19.5 rushing attempts (hit, finished with 17); Omarion Hampton under 16.5 rushing attempts (missed, finished with 22); Baker Mayfield under 3.5 rushing attempts (hit, finished with 2). Other standouts: Sam Darnold over 0.5 interceptions thrown (2) and Ryan Fitzgerald under 1.5 fg made (1). That puts the season at 177-128 on legs (58.0%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
+   "writeup_words": 171,
+   "updated_at": "2026-12-03T09:07:06-06:00"
   }
  },
- "updated_at": "2026-12-01T09:59:03-06:00"
+ "updated_at": "2026-12-03T09:07:06-06:00"
 }
