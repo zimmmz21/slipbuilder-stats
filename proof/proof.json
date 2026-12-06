@@ -1,10 +1,121 @@
 {
-  "updated_at": "2026-11-24T20:00:33-06:00",
+  "updated_at": "2026-12-06T16:44:43-06:00",
   "page_size": 12,
   "counts": {
-    "legs_pages": 17
+    "legs_pages": 18
   },
   "items": [
+    {
+      "type": "legs_page",
+      "id": "cashed-legs-18",
+      "page": 18,
+      "date": "2026-12-06",
+      "date_from": "2026-11-26",
+      "title_v": 2,
+      "title": "Legs Hit · Page 18",
+      "image": "https://raw.githubusercontent.com/zimmmz21/slipbuilder-stats/main/proof/legs/cashed-legs-18.png",
+      "summary": "12 legs hit · Nov 26 – Dec 6, 2026",
+      "legs": [
+        {
+          "date": "2026-12-06",
+          "player": "Jacory Croskey-Merritt",
+          "stat": "Rushing Attempts",
+          "line": 14.5,
+          "side": "Less",
+          "final": 14
+        },
+        {
+          "date": "2026-12-03",
+          "player": "Kyren Williams",
+          "stat": "Receptions",
+          "line": 3.5,
+          "side": "Less",
+          "final": 1
+        },
+        {
+          "date": "2026-11-30",
+          "player": "Baker Mayfield",
+          "stat": "Rushing Attempts",
+          "line": 3.5,
+          "side": "Less",
+          "final": 2
+        },
+        {
+          "date": "2026-11-30",
+          "player": "Ryan Fitzgerald",
+          "stat": "FG Made",
+          "line": 1.5,
+          "side": "Less",
+          "final": 1
+        },
+        {
+          "date": "2026-11-29",
+          "player": "Zay Flowers",
+          "stat": "Receptions",
+          "line": 6.5,
+          "side": "Less",
+          "final": 5
+        },
+        {
+          "date": "2026-11-29",
+          "player": "David Montgomery",
+          "stat": "Rushing Attempts",
+          "line": 13.5,
+          "side": "Less",
+          "final": 13
+        },
+        {
+          "date": "2026-11-29",
+          "player": "Chig Okonkwo",
+          "stat": "Receptions",
+          "line": 3.5,
+          "side": "More",
+          "final": 4
+        },
+        {
+          "date": "2026-11-29",
+          "player": "Jacory Croskey-Merritt",
+          "stat": "Rushing Attempts",
+          "line": 13.5,
+          "side": "Less",
+          "final": 12
+        },
+        {
+          "date": "2026-11-29",
+          "player": "Sam Darnold",
+          "stat": "Interceptions Thrown",
+          "line": 0.5,
+          "side": "More",
+          "final": 2
+        },
+        {
+          "date": "2026-11-26",
+          "player": "Sam LaPorta",
+          "stat": "Receptions",
+          "line": 4.5,
+          "side": "Less",
+          "final": 4
+        },
+        {
+          "date": "2026-11-26",
+          "player": "Emmett Johnson",
+          "stat": "Rushing Attempts",
+          "line": 19.5,
+          "side": "Less",
+          "final": 17
+        },
+        {
+          "date": "2026-11-26",
+          "player": "Josh Allen",
+          "stat": "Rushing Attempts",
+          "line": 8.5,
+          "side": "Less",
+          "final": 7
+        }
+      ],
+      "width": 1080,
+      "height": 1852
+    },
     {
       "type": "legs_page",
       "id": "cashed-legs-17",
@@ -1894,6 +2005,7 @@
     }
   ],
   "legs_pages": [
+    "cashed-legs-18",
     "cashed-legs-17",
     "cashed-legs-16",
     "cashed-legs-15",
