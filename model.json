@@ -1,17 +1,17 @@
 {
-  "graded_props": 273137,
+  "graded_props": 273141,
   "graded_props_2023_2025": 247510,
-  "graded_props_2026": 25627,
+  "graded_props_2026": 25631,
   "graded_2026_by_first_source": {
     "dk_board": 25446,
     "why_tags_2026": 165,
-    "ledger": 16
+    "ledger": 20
   },
   "trained_lines": 124782,
   "prop_categories": 31,
   "trained_through": "2026 W13",
   "slate_date": "2026-12-06",
-  "lines_scanned": 7860,
+  "lines_scanned": 7859,
   "slate_games": 12,
   "slate_markets": 76,
   "calib_under_n": 2492,
@@ -19,6 +19,6 @@
   "calib_under_hit_pct": 65.4,
   "day_start_date": "2026-12-06",
   "day_start_graded_props": 273137,
-  "added_today": 0,
-  "updated_at": "2026-12-06T15:14:44-06:00"
+  "added_today": 4,
+  "updated_at": "2026-12-06T15:15:13-06:00"
 }
