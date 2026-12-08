@@ -11,7 +11,7 @@
   "prop_categories": 31,
   "trained_through": "2026 W13",
   "slate_date": "2026-12-10",
-  "lines_scanned": 2004,
+  "lines_scanned": 2025,
   "slate_games": 15,
   "slate_markets": 33,
   "calib_under_n": 2492,
@@ -20,5 +20,5 @@
   "day_start_date": "2026-12-08",
   "day_start_graded_props": 273145,
   "added_today": 4,
-  "updated_at": "2026-12-08T11:33:32-06:00"
+  "updated_at": "2026-12-08T12:25:13-06:00"
 }
