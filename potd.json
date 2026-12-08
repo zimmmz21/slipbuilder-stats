@@ -1,6 +1,6 @@
 {
  "v": 1,
- "current_week": 13,
+ "current_week": 14,
  "weeks": {
   "5": {
    "week": 5,
@@ -1516,18 +1516,149 @@
     ]
    },
    "season": {
-    "w": 177,
-    "l": 128,
-    "pct": 58.0
+    "w": 186,
+    "l": 135,
+    "pct": 57.9
    },
    "so_far": {
-    "w": 6,
-    "l": 6
+    "w": 9,
+    "l": 7
    },
-   "writeup": "Week 13 runs Tue Dec 1 to Mon Dec 7 with 14 games (1 on Thursday, 12 on Sunday, 1 on Monday). It opens with KC at LAR on Thursday at 7:15 PM CT and closes with DAL at SEA on Monday night. The free pick for this week is Josh Allen under 6.5 rushing attempts in BUF @ NE. The reason in one line: Under 6.5 in 3 of last 5, avg 5; NE allows the 4th-fewest QB carries per game. Earlier this week the free pick was Blake Corum under 16.5 rushing attempts (missed, finished with 19). So far this week the official picks are 6-6. Last week (Week 12) the official picks went 10-6 (62.5% of legs hit). The free picks went 2-1: Emmett Johnson under 19.5 rushing attempts (hit, finished with 17); Omarion Hampton under 16.5 rushing attempts (missed, finished with 22); Baker Mayfield under 3.5 rushing attempts (hit, finished with 2). Other standouts: Sam Darnold over 0.5 interceptions thrown (2) and Ryan Fitzgerald under 1.5 fg made (1). That puts the season at 177-128 on legs (58.0%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
-   "writeup_words": 206,
-   "updated_at": "2026-12-07T08:25:40-06:00"
+   "writeup": "Week 13 runs Tue Dec 1 to Mon Dec 7 with 14 games (1 on Thursday, 12 on Sunday, 1 on Monday). It opens with KC at LAR on Thursday at 7:15 PM CT and closes with DAL at SEA on Monday night. The free picks were Blake Corum under 16.5 rushing attempts (missed, finished with 19); Josh Allen under 6.5 rushing attempts (missed, finished with 8). The week's official picks finished 9-7 (56.2% of legs hit). Last week (Week 12) the official picks went 10-6 (62.5% of legs hit). The free picks went 2-1: Emmett Johnson under 19.5 rushing attempts (hit, finished with 17); Omarion Hampton under 16.5 rushing attempts (missed, finished with 22); Baker Mayfield under 3.5 rushing attempts (hit, finished with 2). Other standouts: Sam Darnold over 0.5 interceptions thrown (2) and Ryan Fitzgerald under 1.5 fg made (1). That puts the season at 186-135 on legs (57.9%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
+   "writeup_words": 175,
+   "updated_at": "2026-12-08T10:19:31-06:00"
+  },
+  "14": {
+   "week": 14,
+   "range": {
+    "start": "2026-12-08",
+    "end": "2026-12-14"
+   },
+   "games": [
+    {
+     "away": "MIN",
+     "home": "NE",
+     "kickoff": "2026-12-11T01:15:00Z"
+    },
+    {
+     "away": "ATL",
+     "home": "CLE",
+     "kickoff": "2026-12-13T18:00:00Z"
+    },
+    {
+     "away": "CHI",
+     "home": "MIA",
+     "kickoff": "2026-12-13T18:00:00Z"
+    },
+    {
+     "away": "DEN",
+     "home": "NYJ",
+     "kickoff": "2026-12-13T18:00:00Z"
+    },
+    {
+     "away": "HOU",
+     "home": "WSH",
+     "kickoff": "2026-12-13T18:00:00Z"
+    },
+    {
+     "away": "IND",
+     "home": "PHI",
+     "kickoff": "2026-12-13T18:00:00Z"
+    },
+    {
+     "away": "KC",
+     "home": "CIN",
+     "kickoff": "2026-12-13T18:00:00Z"
+    },
+    {
+     "away": "NO",
+     "home": "CAR",
+     "kickoff": "2026-12-13T18:00:00Z"
+    },
+    {
+     "away": "TB",
+     "home": "BAL",
+     "kickoff": "2026-12-13T18:00:00Z"
+    },
+    {
+     "away": "TEN",
+     "home": "DET",
+     "kickoff": "2026-12-13T18:00:00Z"
+    },
+    {
+     "away": "LAC",
+     "home": "LV",
+     "kickoff": "2026-12-13T21:05:00Z"
+    },
+    {
+     "away": "LAR",
+     "home": "SF",
+     "kickoff": "2026-12-13T21:25:00Z"
+    },
+    {
+     "away": "NYG",
+     "home": "SEA",
+     "kickoff": "2026-12-13T21:25:00Z"
+    },
+    {
+     "away": "BUF",
+     "home": "GB",
+     "kickoff": "2026-12-14T01:20:00Z"
+    },
+    {
+     "away": "PIT",
+     "home": "JAX",
+     "kickoff": "2026-12-15T01:15:00Z"
+    }
+   ],
+   "potd": null,
+   "potd_game": null,
+   "potds": [],
+   "last_week": {
+    "week": 13,
+    "w": 9,
+    "l": 7,
+    "pct": 56.2,
+    "potds": [
+     {
+      "player": "Blake Corum",
+      "stat": "Rushing Attempts",
+      "line": "16.5",
+      "side": "Less",
+      "reason": "Snap share 36% last game, 35% last 4",
+      "game": "KC @ LAR",
+      "kickoff": "2026-12-03T19:15:00-06:00",
+      "date": "2026-12-03",
+      "result": "MISS",
+      "actual": "19"
+     },
+     {
+      "player": "Josh Allen",
+      "stat": "Rushing Attempts",
+      "line": "6.5",
+      "side": "Less",
+      "reason": "Under 6.5 in 3 of last 5, avg 5; NE allows the 4th-fewest QB carries per game",
+      "game": "BUF @ NE",
+      "kickoff": "2026-12-06T15:25:00-06:00",
+      "date": "2026-12-06",
+      "result": "MISS",
+      "actual": "8"
+     }
+    ]
+   },
+   "season": {
+    "w": 186,
+    "l": 135,
+    "pct": 57.9
+   },
+   "so_far": {
+    "w": 0,
+    "l": 0
+   },
+   "writeup": "Week 14 runs Tue Dec 8 to Mon Dec 14 with 15 games (1 on Thursday, 13 on Sunday, 1 on Monday). It opens with MIN at NE on Thursday at 7:15 PM CT and closes with PIT at JAX on Monday night. The free pick posts on game-day mornings once the official cards are out, starting with the first game of the week. Last week (Week 13) the official picks went 9-7 (56.2% of legs hit). The free picks went 0-2: Blake Corum under 16.5 rushing attempts (missed, finished with 19); Josh Allen under 6.5 rushing attempts (missed, finished with 8). Other standouts: Bryce Young under 1.5 rushing attempts (0) and Kyren Williams under 3.5 receptions (1). That puts the season at 186-135 on legs (57.9%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
+   "writeup_words": 151,
+   "updated_at": "2026-12-08T10:19:31-06:00"
   }
  },
- "updated_at": "2026-12-07T08:25:40-06:00"
+ "updated_at": "2026-12-08T10:19:31-06:00"
 }
