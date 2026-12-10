@@ -1611,9 +1611,29 @@
      "kickoff": "2026-12-15T01:15:00Z"
     }
    ],
-   "potd": null,
-   "potd_game": null,
-   "potds": [],
+   "potd": {
+    "player": "Justin Jefferson",
+    "stat": "Receptions",
+    "line": "7.5",
+    "side": "Less",
+    "reason": "Without Price: 5.2 rec avg, 20/24 under 7.5; MIN runs 57.2 plays per game, league 61.4"
+   },
+   "potd_game": {
+    "game": "MIN @ NE",
+    "kickoff": "2026-12-10T19:15:00-06:00"
+   },
+   "potds": [
+    {
+     "player": "Justin Jefferson",
+     "stat": "Receptions",
+     "line": "7.5",
+     "side": "Less",
+     "reason": "Without Price: 5.2 rec avg, 20/24 under 7.5; MIN runs 57.2 plays per game, league 61.4",
+     "game": "MIN @ NE",
+     "kickoff": "2026-12-10T19:15:00-06:00",
+     "date": "2026-12-10"
+    }
+   ],
    "last_week": {
     "week": 13,
     "w": 9,
@@ -1655,10 +1675,10 @@
     "w": 0,
     "l": 0
    },
-   "writeup": "Week 14 runs Tue Dec 8 to Mon Dec 14 with 15 games (1 on Thursday, 13 on Sunday, 1 on Monday). It opens with MIN at NE on Thursday at 7:15 PM CT and closes with PIT at JAX on Monday night. The free pick posts on game-day mornings once the official cards are out, starting with the first game of the week. Last week (Week 13) the official picks went 9-7 (56.2% of legs hit). The free picks went 0-2: Blake Corum under 16.5 rushing attempts (missed, finished with 19); Josh Allen under 6.5 rushing attempts (missed, finished with 8). Other standouts: Bryce Young under 1.5 rushing attempts (0) and Kyren Williams under 3.5 receptions (1). That puts the season at 186-135 on legs (57.9%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
-   "writeup_words": 151,
-   "updated_at": "2026-12-08T10:19:31-06:00"
+   "writeup": "Week 14 runs Tue Dec 8 to Mon Dec 14 with 15 games (1 on Thursday, 13 on Sunday, 1 on Monday). It opens with MIN at NE on Thursday at 7:15 PM CT and closes with PIT at JAX on Monday night. The free pick for this week is Justin Jefferson under 7.5 receptions in MIN @ NE. The reason in one line: Without Price: 5.2 rec avg, 20/24 under 7.5; MIN runs 57.2 plays per game, league 61.4. Last week (Week 13) the official picks went 9-7 (56.2% of legs hit). The free picks went 0-2: Blake Corum under 16.5 rushing attempts (missed, finished with 19); Josh Allen under 6.5 rushing attempts (missed, finished with 8). Other standouts: Bryce Young under 1.5 rushing attempts (0) and Kyren Williams under 3.5 receptions (1). That puts the season at 186-135 on legs (57.9%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
+   "writeup_words": 167,
+   "updated_at": "2026-12-10T09:01:04-06:00"
   }
  },
- "updated_at": "2026-12-08T10:19:31-06:00"
+ "updated_at": "2026-12-10T09:01:04-06:00"
 }
