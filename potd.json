@@ -1,6 +1,6 @@
 {
  "v": 1,
- "current_week": 14,
+ "current_week": 15,
  "weeks": {
   "5": {
    "week": 5,
@@ -1655,7 +1655,9 @@
      "reason": "Under 3.5 in 4 of last 5, avg 2.8; PIT is tied for the 6th-fewest TE catches allowed per game",
      "game": "PIT @ JAX",
      "kickoff": "2026-12-14T19:15:00-06:00",
-     "date": "2026-12-14"
+     "date": "2026-12-14",
+     "result": "HIT",
+     "actual": "0"
     }
    ],
    "last_week": {
@@ -1691,18 +1693,166 @@
     ]
    },
    "season": {
-    "w": 186,
-    "l": 135,
-    "pct": 57.9
+    "w": 198,
+    "l": 139,
+    "pct": 58.8
    },
    "so_far": {
-    "w": 9,
-    "l": 3
+    "w": 12,
+    "l": 4
    },
-   "writeup": "Week 14 runs Tue Dec 8 to Mon Dec 14 with 15 games (1 on Thursday, 13 on Sunday, 1 on Monday). It opens with MIN at NE on Thursday at 7:15 PM CT and closes with PIT at JAX on Monday night. The free pick for this week is Brenton Strange under 3.5 receptions in PIT @ JAX. The reason in one line: Under 3.5 in 4 of last 5, avg 2.8; PIT is tied for the 6th-fewest TE catches allowed per game. Earlier this week the free picks were Justin Jefferson under 7.5 receptions (hit, finished with 7); Kaytron Allen under 8.5 rushing attempts (missed, finished with 15). So far this week the official picks are 9-3. Last week (Week 13) the official picks went 9-7 (56.2% of legs hit). The free picks went 0-2: Blake Corum under 16.5 rushing attempts (missed, finished with 19); Josh Allen under 6.5 rushing attempts (missed, finished with 8). Other standouts: Bryce Young under 1.5 rushing attempts (0) and Kyren Williams under 3.5 receptions (1). That puts the season at 186-135 on legs (57.9%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
-   "writeup_words": 206,
-   "updated_at": "2026-12-14T08:25:59-06:00"
+   "writeup": "Week 14 runs Tue Dec 8 to Mon Dec 14 with 15 games (1 on Thursday, 13 on Sunday, 1 on Monday). It opens with MIN at NE on Thursday at 7:15 PM CT and closes with PIT at JAX on Monday night. The free picks were Justin Jefferson under 7.5 receptions (hit, finished with 7); Kaytron Allen under 8.5 rushing attempts (missed, finished with 15); Brenton Strange under 3.5 receptions (hit, finished with 0). The week's official picks finished 12-4 (75.0% of legs hit). Last week (Week 13) the official picks went 9-7 (56.2% of legs hit). The free picks went 0-2: Blake Corum under 16.5 rushing attempts (missed, finished with 19); Josh Allen under 6.5 rushing attempts (missed, finished with 8). Other standouts: Bryce Young under 1.5 rushing attempts (0) and Kyren Williams under 3.5 receptions (1). That puts the season at 198-139 on legs (58.8%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
+   "writeup_words": 172,
+   "updated_at": "2026-12-15T09:30:19-06:00"
+  },
+  "15": {
+   "week": 15,
+   "range": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+   },
+   "games": [
+    {
+     "away": "SF",
+     "home": "LAC",
+     "kickoff": "2026-12-18T01:15:00Z"
+    },
+    {
+     "away": "SEA",
+     "home": "PHI",
+     "kickoff": "2026-12-19T22:00:00Z"
+    },
+    {
+     "away": "CHI",
+     "home": "BUF",
+     "kickoff": "2026-12-20T01:20:00Z"
+    },
+    {
+     "away": "ATL",
+     "home": "WSH",
+     "kickoff": "2026-12-20T18:00:00Z"
+    },
+    {
+     "away": "BAL",
+     "home": "PIT",
+     "kickoff": "2026-12-20T18:00:00Z"
+    },
+    {
+     "away": "CIN",
+     "home": "CAR",
+     "kickoff": "2026-12-20T18:00:00Z"
+    },
+    {
+     "away": "CLE",
+     "home": "NYG",
+     "kickoff": "2026-12-20T18:00:00Z"
+    },
+    {
+     "away": "IND",
+     "home": "TEN",
+     "kickoff": "2026-12-20T18:00:00Z"
+    },
+    {
+     "away": "JAX",
+     "home": "HOU",
+     "kickoff": "2026-12-20T18:00:00Z"
+    },
+    {
+     "away": "MIA",
+     "home": "GB",
+     "kickoff": "2026-12-20T18:00:00Z"
+    },
+    {
+     "away": "NO",
+     "home": "TB",
+     "kickoff": "2026-12-20T18:00:00Z"
+    },
+    {
+     "away": "NYJ",
+     "home": "ARI",
+     "kickoff": "2026-12-20T21:05:00Z"
+    },
+    {
+     "away": "DAL",
+     "home": "LAR",
+     "kickoff": "2026-12-20T21:25:00Z"
+    },
+    {
+     "away": "DEN",
+     "home": "LV",
+     "kickoff": "2026-12-20T21:25:00Z"
+    },
+    {
+     "away": "DET",
+     "home": "MIN",
+     "kickoff": "2026-12-21T01:20:00Z"
+    },
+    {
+     "away": "NE",
+     "home": "KC",
+     "kickoff": "2026-12-22T01:15:00Z"
+    }
+   ],
+   "potd": null,
+   "potd_game": null,
+   "potds": [],
+   "last_week": {
+    "week": 14,
+    "w": 12,
+    "l": 4,
+    "pct": 75.0,
+    "potds": [
+     {
+      "player": "Justin Jefferson",
+      "stat": "Receptions",
+      "line": "7.5",
+      "side": "Less",
+      "reason": "Without Price: 5.2 rec avg, 20/24 under 7.5; MIN runs 57.2 plays per game, league 61.4",
+      "game": "MIN @ NE",
+      "kickoff": "2026-12-10T19:15:00-06:00",
+      "date": "2026-12-10",
+      "result": "HIT",
+      "actual": "7"
+     },
+     {
+      "player": "Kaytron Allen",
+      "stat": "Rushing Attempts",
+      "line": "8.5",
+      "side": "Less",
+      "reason": "Under 8.5 in 5 of last 5, avg 1.2; CHI allows the 3rd-fewest RB carries per game",
+      "game": "CHI @ MIA",
+      "kickoff": "2026-12-13T12:00:00-06:00",
+      "date": "2026-12-13",
+      "result": "MISS",
+      "actual": "15"
+     },
+     {
+      "player": "Brenton Strange",
+      "stat": "Receptions",
+      "line": "3.5",
+      "side": "Less",
+      "reason": "Under 3.5 in 4 of last 5, avg 2.8; PIT is tied for the 6th-fewest TE catches allowed per game",
+      "game": "PIT @ JAX",
+      "kickoff": "2026-12-14T19:15:00-06:00",
+      "date": "2026-12-14",
+      "result": "HIT",
+      "actual": "0"
+     }
+    ]
+   },
+   "season": {
+    "w": 198,
+    "l": 139,
+    "pct": 58.8
+   },
+   "so_far": {
+    "w": 0,
+    "l": 0
+   },
+   "writeup": "Week 15 runs Tue Dec 15 to Mon Dec 21 with 16 games (1 on Thursday, 2 on Saturday, 12 on Sunday, 1 on Monday). It opens with SF at LAC on Thursday at 7:15 PM CT and closes with NE at KC on Monday night. The free pick posts on game-day mornings once the official cards are out, starting with the first game of the week. Last week (Week 14) the official picks went 12-4 (75.0% of legs hit). The free picks went 2-1: Justin Jefferson under 7.5 receptions (hit, finished with 7); Kaytron Allen under 8.5 rushing attempts (missed, finished with 15); Brenton Strange under 3.5 receptions (hit, finished with 0). Other standouts: Joey Slye over 1.5 extra points made (3) and Hunter Henry over 22.5 receiving yards (43). That puts the season at 198-139 on legs (58.8%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
+   "writeup_words": 164,
+   "updated_at": "2026-12-15T09:30:19-06:00"
   }
  },
- "updated_at": "2026-12-14T08:25:59-06:00"
+ "updated_at": "2026-12-15T09:30:19-06:00"
 }
