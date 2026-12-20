@@ -1,10 +1,121 @@
 {
-  "updated_at": "2026-12-13T15:48:41-06:00",
+  "updated_at": "2026-12-20T15:19:20-06:00",
   "page_size": 12,
   "counts": {
-    "legs_pages": 19
+    "legs_pages": 20
   },
   "items": [
+    {
+      "type": "legs_page",
+      "id": "cashed-legs-20",
+      "page": 20,
+      "date": "2026-12-20",
+      "date_from": "2026-12-13",
+      "title_v": 2,
+      "title": "Legs Hit · Page 20",
+      "image": "https://raw.githubusercontent.com/zimmmz21/slipbuilder-stats/main/proof/legs/cashed-legs-20.png",
+      "summary": "12 legs hit · Dec 13 – Dec 20, 2026",
+      "legs": [
+        {
+          "date": "2026-12-20",
+          "player": "Raheim Sanders",
+          "stat": "Rushing Attempts",
+          "line": 13.5,
+          "side": "Less",
+          "final": 11
+        },
+        {
+          "date": "2026-12-17",
+          "player": "Brock Purdy",
+          "stat": "Rushing Attempts",
+          "line": 4.5,
+          "side": "Less",
+          "final": 2
+        },
+        {
+          "date": "2026-12-17",
+          "player": "Ladd McConkey",
+          "stat": "Receptions",
+          "line": 5.5,
+          "side": "Less",
+          "final": 3
+        },
+        {
+          "date": "2026-12-17",
+          "player": "George Kittle",
+          "stat": "Receptions",
+          "line": 4.5,
+          "side": "Less",
+          "final": 4
+        },
+        {
+          "date": "2026-12-17",
+          "player": "Justin Herbert",
+          "stat": "Rushing Attempts",
+          "line": 5.5,
+          "side": "Less",
+          "final": 3
+        },
+        {
+          "date": "2026-12-14",
+          "player": "Brenton Strange",
+          "stat": "Receptions",
+          "line": 3.5,
+          "side": "Less",
+          "final": 0
+        },
+        {
+          "date": "2026-12-14",
+          "player": "Chris Boswell",
+          "stat": "Kicking Points",
+          "line": 5.5,
+          "side": "More",
+          "final": 9
+        },
+        {
+          "date": "2026-12-14",
+          "player": "Trevor Lawrence",
+          "stat": "Passing TDs",
+          "line": 1.5,
+          "side": "Less",
+          "final": 1
+        },
+        {
+          "date": "2026-12-13",
+          "player": "Jaylen Wright",
+          "stat": "Rushing Yards",
+          "line": 28.5,
+          "side": "Less",
+          "final": 21
+        },
+        {
+          "date": "2026-12-13",
+          "player": "Travis Etienne",
+          "stat": "Rushing Yards",
+          "line": 49.5,
+          "side": "Less",
+          "final": 22
+        },
+        {
+          "date": "2026-12-13",
+          "player": "Joey Slye",
+          "stat": "Extra Points Made",
+          "line": 1.5,
+          "side": "More",
+          "final": 3
+        },
+        {
+          "date": "2026-12-13",
+          "player": "J.J. McCarthy",
+          "stat": "Passing TDs",
+          "line": 0.5,
+          "side": "More",
+          "final": 1
+        }
+      ],
+      "width": 1080,
+      "height": 1852
+    },
     {
       "type": "legs_page",
       "id": "cashed-legs-19",
@@ -2116,6 +2227,7 @@
     }
   ],
   "legs_pages": [
+    "cashed-legs-20",
     "cashed-legs-19",
     "cashed-legs-18",
     "cashed-legs-17",
