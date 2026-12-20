@@ -1794,15 +1794,15 @@
     }
    ],
    "potd": {
-    "player": "Brock Purdy",
+    "player": "Raheim Sanders",
     "stat": "Rushing Attempts",
-    "line": "4.5",
+    "line": "13.5",
     "side": "Less",
-    "reason": "Averaging 4.4 over the last 5, below 4.5"
+    "reason": "Under 13.5 in 4 of last 5, avg 6.6; Without Judkins: 5.3 carries avg, 3/3 under 13.5"
    },
    "potd_game": {
-    "game": "SF @ LAC",
-    "kickoff": "2026-12-17T19:15:00-06:00"
+    "game": "CLE @ NYG",
+    "kickoff": "2026-12-20T12:00:00-06:00"
    },
    "potds": [
     {
@@ -1813,7 +1813,19 @@
      "reason": "Averaging 4.4 over the last 5, below 4.5",
      "game": "SF @ LAC",
      "kickoff": "2026-12-17T19:15:00-06:00",
-     "date": "2026-12-17"
+     "date": "2026-12-17",
+     "result": "HIT",
+     "actual": "2"
+    },
+    {
+     "player": "Raheim Sanders",
+     "stat": "Rushing Attempts",
+     "line": "13.5",
+     "side": "Less",
+     "reason": "Under 13.5 in 4 of last 5, avg 6.6; Without Judkins: 5.3 carries avg, 3/3 under 13.5",
+     "game": "CLE @ NYG",
+     "kickoff": "2026-12-20T12:00:00-06:00",
+     "date": "2026-12-20"
     }
    ],
    "last_week": {
@@ -1866,13 +1878,13 @@
     "pct": 58.8
    },
    "so_far": {
-    "w": 0,
+    "w": 4,
     "l": 0
    },
-   "writeup": "Week 15 runs Tue Dec 15 to Mon Dec 21 with 16 games (1 on Thursday, 2 on Saturday, 12 on Sunday, 1 on Monday). It opens with SF at LAC on Thursday at 7:15 PM CT and closes with NE at KC on Monday night. The free pick for this week is Brock Purdy under 4.5 rushing attempts in SF @ LAC. The reason in one line: Averaging 4.4 over the last 5, below 4.5. Last week (Week 14) the official picks went 12-4 (75.0% of legs hit). The free picks went 2-1: Justin Jefferson under 7.5 receptions (hit, finished with 7); Kaytron Allen under 8.5 rushing attempts (missed, finished with 15); Brenton Strange under 3.5 receptions (hit, finished with 0). Other standouts: Joey Slye over 1.5 extra points made (3) and Hunter Henry over 22.5 receiving yards (43). That puts the season at 198-139 on legs (58.8%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
-   "writeup_words": 173,
-   "updated_at": "2026-12-17T08:25:11-06:00"
+   "writeup": "Week 15 runs Tue Dec 15 to Mon Dec 21 with 16 games (1 on Thursday, 2 on Saturday, 12 on Sunday, 1 on Monday). It opens with SF at LAC on Thursday at 7:15 PM CT and closes with NE at KC on Monday night. The free pick for this week is Raheim Sanders under 13.5 rushing attempts in CLE @ NYG. The reason in one line: Under 13.5 in 4 of last 5, avg 6.6; Without Judkins: 5.3 carries avg, 3/3 under 13.5. Earlier this week the free pick was Brock Purdy under 4.5 rushing attempts (hit, finished with 2). So far this week the official picks are 4-0. Last week (Week 14) the official picks went 12-4 (75.0% of legs hit). The free picks went 2-1: Justin Jefferson under 7.5 receptions (hit, finished with 7); Kaytron Allen under 8.5 rushing attempts (missed, finished with 15); Brenton Strange under 3.5 receptions (hit, finished with 0). Other standouts: Joey Slye over 1.5 extra points made (3) and Hunter Henry over 22.5 receiving yards (43). That puts the season at 198-139 on legs (58.8%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
+   "writeup_words": 208,
+   "updated_at": "2026-12-20T08:28:21-06:00"
   }
  },
- "updated_at": "2026-12-17T08:25:11-06:00"
+ "updated_at": "2026-12-20T08:28:21-06:00"
 }
