@@ -1,10 +1,121 @@
 {
-  "updated_at": "2026-12-20T15:19:20-06:00",
+  "updated_at": "2026-12-27T12:19:06-06:00",
   "page_size": 12,
   "counts": {
-    "legs_pages": 20
+    "legs_pages": 21
   },
   "items": [
+    {
+      "type": "legs_page",
+      "id": "cashed-legs-21",
+      "page": 21,
+      "date": "2026-12-26",
+      "date_from": "2026-12-20",
+      "title_v": 2,
+      "title": "Legs Hit · Page 21",
+      "image": "https://raw.githubusercontent.com/zimmmz21/slipbuilder-stats/main/proof/legs/cashed-legs-21.png",
+      "summary": "12 legs hit · Dec 20 – Dec 26, 2026",
+      "legs": [
+        {
+          "date": "2026-12-26",
+          "player": "Ja'Marr Chase",
+          "stat": "Receptions",
+          "line": 7.5,
+          "side": "Less",
+          "final": 5
+        },
+        {
+          "date": "2026-12-26",
+          "player": "Anthony Gould",
+          "stat": "Longest Reception",
+          "line": 17.5,
+          "side": "More",
+          "final": 25
+        },
+        {
+          "date": "2026-12-26",
+          "player": "Jordan Mason",
+          "stat": "Rushing Attempts",
+          "line": 12.5,
+          "side": "Less",
+          "final": 10
+        },
+        {
+          "date": "2026-12-25",
+          "player": "Matthew Golden",
+          "stat": "Receptions",
+          "line": 5.5,
+          "side": "Less",
+          "final": 4
+        },
+        {
+          "date": "2026-12-25",
+          "player": "DJ Moore",
+          "stat": "Receptions",
+          "line": 4.5,
+          "side": "Less",
+          "final": 3
+        },
+        {
+          "date": "2026-12-25",
+          "player": "Bo Nix",
+          "stat": "Rushing Attempts",
+          "line": 3.5,
+          "side": "Less",
+          "final": 1
+        },
+        {
+          "date": "2026-12-25",
+          "player": "Josh Allen",
+          "stat": "Rushing Attempts",
+          "line": 8.5,
+          "side": "Less",
+          "final": 4
+        },
+        {
+          "date": "2026-12-25",
+          "player": "Emanuel Wilson",
+          "stat": "Longest Rush",
+          "line": 11.5,
+          "side": "More",
+          "final": 13
+        },
+        {
+          "date": "2026-12-24",
+          "player": "Jake Elliott",
+          "stat": "Extra Points Made",
+          "line": 1.5,
+          "side": "Less",
+          "final": 1
+        },
+        {
+          "date": "2026-12-21",
+          "player": "Patrick Mahomes",
+          "stat": "Passing Attempts",
+          "line": 33.5,
+          "side": "Less",
+          "final": 27
+        },
+        {
+          "date": "2026-12-20",
+          "player": "Bam Knight",
+          "stat": "Rushing Attempts",
+          "line": 7.5,
+          "side": "Less",
+          "final": 6
+        },
+        {
+          "date": "2026-12-20",
+          "player": "Kirk Cousins",
+          "stat": "Interceptions Thrown",
+          "line": 0.5,
+          "side": "More",
+          "final": 2
+        }
+      ],
+      "width": 1080,
+      "height": 1852
+    },
     {
       "type": "legs_page",
       "id": "cashed-legs-20",
@@ -2227,6 +2338,7 @@
     }
   ],
   "legs_pages": [
+    "cashed-legs-21",
     "cashed-legs-20",
     "cashed-legs-19",
     "cashed-legs-18",
