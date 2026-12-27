@@ -1988,15 +1988,15 @@
     }
    ],
    "potd": {
-    "player": "Jordan Mason",
+    "player": "Brian Robinson",
     "stat": "Rushing Attempts",
-    "line": "12.5",
+    "line": "15.5",
     "side": "Less",
-    "reason": "Under 12.5 in 4 of last 5, avg 11.4; Snap share down to 25% from 45%"
+    "reason": "Under 15.5 in 5 of last 5, avg 8.8; TB allows the 5th-fewest RB carries per game"
    },
    "potd_game": {
-    "game": "WSH @ MIN",
-    "kickoff": "2026-12-26T19:00:00-06:00"
+    "game": "TB @ ATL",
+    "kickoff": "2026-12-27T12:00:00-06:00"
    },
    "potds": [
     {
@@ -2031,7 +2031,19 @@
      "reason": "Under 12.5 in 4 of last 5, avg 11.4; Snap share down to 25% from 45%",
      "game": "WSH @ MIN",
      "kickoff": "2026-12-26T19:00:00-06:00",
-     "date": "2026-12-26"
+     "date": "2026-12-26",
+     "result": "HIT",
+     "actual": "10"
+    },
+    {
+     "player": "Brian Robinson",
+     "stat": "Rushing Attempts",
+     "line": "15.5",
+     "side": "Less",
+     "reason": "Under 15.5 in 5 of last 5, avg 8.8; TB allows the 5th-fewest RB carries per game",
+     "game": "TB @ ATL",
+     "kickoff": "2026-12-27T12:00:00-06:00",
+     "date": "2026-12-27"
     }
    ],
    "last_week": {
@@ -2084,13 +2096,13 @@
     "pct": 58.4
    },
    "so_far": {
-    "w": 6,
+    "w": 10,
     "l": 6
    },
-   "writeup": "Week 16 runs Tue Dec 22 to Mon Dec 28 with 16 games (1 on Thursday, 3 on Friday, 2 on Saturday, 9 on Sunday, 1 on Monday). It opens with HOU at PHI on Thursday at 7:15 PM CT and closes with NYG at DET on Monday night. The free pick for this week is Jordan Mason under 12.5 rushing attempts in WSH @ MIN. The reason in one line: Under 12.5 in 4 of last 5, avg 11.4; Snap share down to 25% from 45%. Earlier this week the free picks were AJ Dillon under 15.5 rushing yards (missed, finished with 44); Matthew Golden under 5.5 receptions (hit, finished with 4). So far this week the official picks are 6-6. Last week (Week 15) the official picks went 8-8 (50.0% of legs hit). The free picks went 2-1: Brock Purdy under 4.5 rushing attempts (hit, finished with 2); Raheim Sanders under 13.5 rushing attempts (hit, finished with 11); Kenneth Walker III under 19.5 rushing attempts (missed, finished with 25). Other standouts: Kirk Cousins over 0.5 interceptions thrown (2) and Ladd McConkey under 5.5 receptions (3). That puts the season at 206-147 on legs (58.4%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
-   "writeup_words": 220,
-   "updated_at": "2026-12-26T09:25:24-06:00"
+   "writeup": "Week 16 runs Tue Dec 22 to Mon Dec 28 with 16 games (1 on Thursday, 3 on Friday, 2 on Saturday, 9 on Sunday, 1 on Monday). It opens with HOU at PHI on Thursday at 7:15 PM CT and closes with NYG at DET on Monday night. The free pick for this week is Brian Robinson under 15.5 rushing attempts in TB @ ATL. The reason in one line: Under 15.5 in 5 of last 5, avg 8.8; TB allows the 5th-fewest RB carries per game. Earlier this week the free picks were AJ Dillon under 15.5 rushing yards (missed, finished with 44); Matthew Golden under 5.5 receptions (hit, finished with 4); Jordan Mason under 12.5 rushing attempts (hit, finished with 10). So far this week the official picks are 10-6. Last week (Week 15) the official picks went 8-8 (50.0% of legs hit). The free picks went 2-1: Brock Purdy under 4.5 rushing attempts (hit, finished with 2); Raheim Sanders under 13.5 rushing attempts (hit, finished with 11); Kenneth Walker III under 19.5 rushing attempts (missed, finished with 25). Other standouts: Kirk Cousins over 0.5 interceptions thrown (2) and Ladd McConkey under 5.5 receptions (3). That puts the season at 206-147 on legs (58.4%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
+   "writeup_words": 231,
+   "updated_at": "2026-12-27T08:25:01-06:00"
   }
  },
- "updated_at": "2026-12-26T09:25:24-06:00"
+ "updated_at": "2026-12-27T08:25:01-06:00"
 }
