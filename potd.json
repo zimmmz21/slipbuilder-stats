@@ -1,6 +1,6 @@
 {
  "v": 1,
- "current_week": 16,
+ "current_week": 17,
  "weeks": {
   "5": {
    "week": 5,
@@ -2055,7 +2055,9 @@
      "reason": "Snaps 75% to 53% last 2 games; DET allows the 2nd-fewest RB carries per game",
      "game": "NYG @ DET",
      "kickoff": "2026-12-28T19:15:00-06:00",
-     "date": "2026-12-28"
+     "date": "2026-12-28",
+     "result": "HIT",
+     "actual": "5"
     }
    ],
    "last_week": {
@@ -2103,18 +2105,190 @@
     ]
    },
    "season": {
-    "w": 206,
-    "l": 147,
-    "pct": 58.4
+    "w": 225,
+    "l": 156,
+    "pct": 59.1
    },
    "so_far": {
-    "w": 15,
+    "w": 19,
     "l": 9
    },
-   "writeup": "Week 16 runs Tue Dec 22 to Mon Dec 28 with 16 games (1 on Thursday, 3 on Friday, 2 on Saturday, 9 on Sunday, 1 on Monday). It opens with HOU at PHI on Thursday at 7:15 PM CT and closes with NYG at DET on Monday night. The free pick for this week is Cam Skattebo under 12.5 rushing attempts in NYG @ DET. The reason in one line: Snaps 75% to 53% last 2 games; DET allows the 2nd-fewest RB carries per game. Earlier this week the free picks were AJ Dillon under 15.5 rushing yards (missed, finished with 44); Matthew Golden under 5.5 receptions (hit, finished with 4); Jordan Mason under 12.5 rushing attempts (hit, finished with 10); Brian Robinson under 15.5 rushing attempts (hit, finished with 8). So far this week the official picks are 15-9. Last week (Week 15) the official picks went 8-8 (50.0% of legs hit). The free picks went 2-1: Brock Purdy under 4.5 rushing attempts (hit, finished with 2); Raheim Sanders under 13.5 rushing attempts (hit, finished with 11); Kenneth Walker III under 19.5 rushing attempts (missed, finished with 25). Other standouts: Kirk Cousins over 0.5 interceptions thrown (2) and Ladd McConkey under 5.5 receptions (3). That puts the season at 206-147 on legs (58.4%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
-   "writeup_words": 239,
-   "updated_at": "2026-12-28T08:33:43-06:00"
+   "writeup": "Week 16 runs Tue Dec 22 to Mon Dec 28 with 16 games (1 on Thursday, 3 on Friday, 2 on Saturday, 9 on Sunday, 1 on Monday). It opens with HOU at PHI on Thursday at 7:15 PM CT and closes with NYG at DET on Monday night. The free picks were AJ Dillon under 15.5 rushing yards (missed, finished with 44); Matthew Golden under 5.5 receptions (hit, finished with 4); Jordan Mason under 12.5 rushing attempts (hit, finished with 10); Brian Robinson under 15.5 rushing attempts (hit, finished with 8); Cam Skattebo under 12.5 rushing attempts (hit, finished with 5). The week's official picks finished 19-9 (67.9% of legs hit). Last week (Week 15) the official picks went 8-8 (50.0% of legs hit). The free picks went 2-1: Brock Purdy under 4.5 rushing attempts (hit, finished with 2); Raheim Sanders under 13.5 rushing attempts (hit, finished with 11); Kenneth Walker III under 19.5 rushing attempts (missed, finished with 25). Other standouts: Kirk Cousins over 0.5 interceptions thrown (2) and Ladd McConkey under 5.5 receptions (3). That puts the season at 225-156 on legs (59.1%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
+   "writeup_words": 210,
+   "updated_at": "2026-12-29T09:30:01-06:00"
+  },
+  "17": {
+   "week": 17,
+   "range": {
+    "start": "2026-12-29",
+    "end": "2027-01-04"
+   },
+   "games": [
+    {
+     "away": "BAL",
+     "home": "CIN",
+     "kickoff": "2027-01-01T01:15:00Z"
+    },
+    {
+     "away": "WSH",
+     "home": "JAX",
+     "kickoff": "2027-01-02T21:30:00Z"
+    },
+    {
+     "away": "KC",
+     "home": "LAC",
+     "kickoff": "2027-01-03T01:00:00Z"
+    },
+    {
+     "away": "BUF",
+     "home": "MIA",
+     "kickoff": "2027-01-03T18:00:00Z"
+    },
+    {
+     "away": "IND",
+     "home": "CLE",
+     "kickoff": "2027-01-03T18:00:00Z"
+    },
+    {
+     "away": "LAR",
+     "home": "TB",
+     "kickoff": "2027-01-03T18:00:00Z"
+    },
+    {
+     "away": "MIN",
+     "home": "NYJ",
+     "kickoff": "2027-01-03T18:00:00Z"
+    },
+    {
+     "away": "NO",
+     "home": "ATL",
+     "kickoff": "2027-01-03T18:00:00Z"
+    },
+    {
+     "away": "NYG",
+     "home": "DAL",
+     "kickoff": "2027-01-03T18:00:00Z"
+    },
+    {
+     "away": "PIT",
+     "home": "TEN",
+     "kickoff": "2027-01-03T18:00:00Z"
+    },
+    {
+     "away": "SEA",
+     "home": "CAR",
+     "kickoff": "2027-01-03T18:00:00Z"
+    },
+    {
+     "away": "LV",
+     "home": "ARI",
+     "kickoff": "2027-01-03T21:05:00Z"
+    },
+    {
+     "away": "DET",
+     "home": "CHI",
+     "kickoff": "2027-01-03T21:25:00Z"
+    },
+    {
+     "away": "PHI",
+     "home": "SF",
+     "kickoff": "2027-01-03T21:25:00Z"
+    },
+    {
+     "away": "DEN",
+     "home": "NE",
+     "kickoff": "2027-01-04T01:20:00Z"
+    },
+    {
+     "away": "HOU",
+     "home": "GB",
+     "kickoff": "2027-01-05T01:15:00Z"
+    }
+   ],
+   "potd": null,
+   "potd_game": null,
+   "potds": [],
+   "last_week": {
+    "week": 16,
+    "w": 19,
+    "l": 9,
+    "pct": 67.9,
+    "potds": [
+     {
+      "player": "AJ Dillon",
+      "stat": "Rushing Yards",
+      "line": "15.5",
+      "side": "Less",
+      "reason": "Under 15.5 in 3 of last 5, avg 8.6; Without Shipley: 10.0 rush yds avg, 4/6 under 15.5",
+      "game": "HOU @ PHI",
+      "kickoff": "2026-12-24T19:15:00-06:00",
+      "date": "2026-12-24",
+      "result": "MISS",
+      "actual": "44"
+     },
+     {
+      "player": "Matthew Golden",
+      "stat": "Receptions",
+      "line": "5.5",
+      "side": "Less",
+      "reason": "Under 5.5 in 4 of last 5, avg 4; Without Kraft: 1.4 rec avg, 7/7 under 5.5; 15 mph wind",
+      "game": "GB @ CHI",
+      "kickoff": "2026-12-25T12:00:00-06:00",
+      "date": "2026-12-25",
+      "result": "HIT",
+      "actual": "4"
+     },
+     {
+      "player": "Jordan Mason",
+      "stat": "Rushing Attempts",
+      "line": "12.5",
+      "side": "Less",
+      "reason": "Under 12.5 in 4 of last 5, avg 11.4; Snap share down to 25% from 45%",
+      "game": "WSH @ MIN",
+      "kickoff": "2026-12-26T19:00:00-06:00",
+      "date": "2026-12-26",
+      "result": "HIT",
+      "actual": "10"
+     },
+     {
+      "player": "Brian Robinson",
+      "stat": "Rushing Attempts",
+      "line": "15.5",
+      "side": "Less",
+      "reason": "Under 15.5 in 5 of last 5, avg 8.8; TB allows the 5th-fewest RB carries per game",
+      "game": "TB @ ATL",
+      "kickoff": "2026-12-27T12:00:00-06:00",
+      "date": "2026-12-27",
+      "result": "HIT",
+      "actual": "8"
+     },
+     {
+      "player": "Cam Skattebo",
+      "stat": "Rushing Attempts",
+      "line": "12.5",
+      "side": "Less",
+      "reason": "Snaps 75% to 53% last 2 games; DET allows the 2nd-fewest RB carries per game",
+      "game": "NYG @ DET",
+      "kickoff": "2026-12-28T19:15:00-06:00",
+      "date": "2026-12-28",
+      "result": "HIT",
+      "actual": "5"
+     }
+    ]
+   },
+   "season": {
+    "w": 225,
+    "l": 156,
+    "pct": 59.1
+   },
+   "so_far": {
+    "w": 0,
+    "l": 0
+   },
+   "writeup": "Week 17 runs Tue Dec 29 to Mon Jan 4 with 16 games (1 on Thursday, 2 on Saturday, 12 on Sunday, 1 on Monday). It opens with BAL at CIN on Thursday at 7:15 PM CT and closes with HOU at GB on Monday night. The free pick posts on game-day mornings once the official cards are out, starting with the first game of the week. Last week (Week 16) the official picks went 19-9 (67.9% of legs hit). The free picks went 4-1: AJ Dillon under 15.5 rushing yards (missed, finished with 44); Matthew Golden under 5.5 receptions (hit, finished with 4); Jordan Mason under 12.5 rushing attempts (hit, finished with 10); Brian Robinson under 15.5 rushing attempts (hit, finished with 8); Cam Skattebo under 12.5 rushing attempts (hit, finished with 5). Other standouts: Gunnar Helm under 4.5 receptions (1) and Bo Nix under 3.5 rushing attempts (1). That puts the season at 225-156 on legs (59.1%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
+   "writeup_words": 183,
+   "updated_at": "2026-12-29T09:30:01-06:00"
   }
  },
- "updated_at": "2026-12-28T08:33:43-06:00"
+ "updated_at": "2026-12-29T09:30:01-06:00"
 }
