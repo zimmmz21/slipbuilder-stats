@@ -1,11 +1,11 @@
 {
-  "graded_props": 283142,
+  "graded_props": 283146,
   "graded_props_2023_2025": 247510,
-  "graded_props_2026": 35632,
+  "graded_props_2026": 35636,
   "graded_2026_by_first_source": {
     "dk_board": 35437,
     "why_tags_2026": 165,
-    "ledger": 30
+    "ledger": 34
   },
   "trained_lines": 134778,
   "prop_categories": 31,
@@ -19,6 +19,6 @@
   "calib_under_hit_pct": 65.4,
   "day_start_date": "2026-12-29",
   "day_start_graded_props": 283142,
-  "added_today": 0,
-  "updated_at": "2026-12-29T00:05:30-06:00"
+  "added_today": 4,
+  "updated_at": "2026-12-29T08:27:18-06:00"
 }
