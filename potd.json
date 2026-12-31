@@ -2205,9 +2205,29 @@
      "kickoff": "2027-01-05T01:15:00Z"
     }
    ],
-   "potd": null,
-   "potd_game": null,
-   "potds": [],
+   "potd": {
+    "player": "Mark Andrews",
+    "stat": "Receptions",
+    "line": "3.5",
+    "side": "Less",
+    "reason": "Under 3.5 in 4 of last 5, avg 2.8"
+   },
+   "potd_game": {
+    "game": "BAL @ CIN",
+    "kickoff": "2026-12-31T19:15:00-06:00"
+   },
+   "potds": [
+    {
+     "player": "Mark Andrews",
+     "stat": "Receptions",
+     "line": "3.5",
+     "side": "Less",
+     "reason": "Under 3.5 in 4 of last 5, avg 2.8",
+     "game": "BAL @ CIN",
+     "kickoff": "2026-12-31T19:15:00-06:00",
+     "date": "2026-12-31"
+    }
+   ],
    "last_week": {
     "week": 16,
     "w": 19,
@@ -2285,10 +2305,10 @@
     "w": 0,
     "l": 0
    },
-   "writeup": "Week 17 runs Tue Dec 29 to Mon Jan 4 with 16 games (1 on Thursday, 2 on Saturday, 12 on Sunday, 1 on Monday). It opens with BAL at CIN on Thursday at 7:15 PM CT and closes with HOU at GB on Monday night. The free pick posts on game-day mornings once the official cards are out, starting with the first game of the week. Last week (Week 16) the official picks went 19-9 (67.9% of legs hit). The free picks went 4-1: AJ Dillon under 15.5 rushing yards (missed, finished with 44); Matthew Golden under 5.5 receptions (hit, finished with 4); Jordan Mason under 12.5 rushing attempts (hit, finished with 10); Brian Robinson under 15.5 rushing attempts (hit, finished with 8); Cam Skattebo under 12.5 rushing attempts (hit, finished with 5). Other standouts: Gunnar Helm under 4.5 receptions (1) and Bo Nix under 3.5 rushing attempts (1). That puts the season at 225-156 on legs (59.1%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
-   "writeup_words": 183,
-   "updated_at": "2026-12-29T09:30:01-06:00"
+   "writeup": "Week 17 runs Tue Dec 29 to Mon Jan 4 with 16 games (1 on Thursday, 2 on Saturday, 12 on Sunday, 1 on Monday). It opens with BAL at CIN on Thursday at 7:15 PM CT and closes with HOU at GB on Monday night. The free pick for this week is Mark Andrews under 3.5 receptions in BAL @ CIN. The reason in one line: Under 3.5 in 4 of last 5, avg 2.8. Last week (Week 16) the official picks went 19-9 (67.9% of legs hit). The free picks went 4-1: AJ Dillon under 15.5 rushing yards (missed, finished with 44); Matthew Golden under 5.5 receptions (hit, finished with 4); Jordan Mason under 12.5 rushing attempts (hit, finished with 10); Brian Robinson under 15.5 rushing attempts (hit, finished with 8); Cam Skattebo under 12.5 rushing attempts (hit, finished with 5). Other standouts: Gunnar Helm under 4.5 receptions (1) and Bo Nix under 3.5 rushing attempts (1). That puts the season at 225-156 on legs (59.1%). Every official leg is graded after the final whistle and counted, wins and losses alike, and every graded pick is on the record page.",
+   "writeup_words": 192,
+   "updated_at": "2026-12-31T08:29:46-06:00"
   }
  },
- "updated_at": "2026-12-29T09:30:01-06:00"
+ "updated_at": "2026-12-31T08:29:46-06:00"
 }
