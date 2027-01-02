@@ -10,15 +10,15 @@
   "trained_lines": 137549,
   "prop_categories": 31,
   "trained_through": "2026 W17",
-  "slate_date": "2027-01-02",
-  "lines_scanned": 6082,
-  "slate_games": 15,
-  "slate_markets": 33,
+  "slate_date": "2027-01-03",
+  "lines_scanned": 7329,
+  "slate_games": 12,
+  "slate_markets": 67,
   "calib_under_n": 2492,
   "calib_under_stated_pct": 64.7,
   "calib_under_hit_pct": 65.4,
   "day_start_date": "2027-01-01",
   "day_start_graded_props": 283150,
   "added_today": 2749,
-  "updated_at": "2027-01-01T18:14:08-06:00"
+  "updated_at": "2027-01-01T18:16:24-06:00"
 }
